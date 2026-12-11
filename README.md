@@ -1,4 +1,4 @@
-# Ledger Service
+# FinLedger
 
 A small money-transfer service built around the core ideas of a financial ledger:
 double-entry bookkeeping, idempotent operations and safe concurrent updates.
